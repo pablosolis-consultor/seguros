@@ -26,7 +26,8 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html pagos.html _site/
-          if [ -d assets ]; then cp -R assets _site/assets; fi
+          cp banner.png _site/banner.png
+          cp 'pablo solis mas-seguros.png' '_site/pablo solis mas-seguros.png'
       - name: Subir artefacto
         uses: actions/upload-pages-artifact@v3
         with:
