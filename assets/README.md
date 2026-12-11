@@ -1,0 +1,1 @@
+Coloca aquí los archivos banner.png y pablo-solis.png para que aparezcan en la portada. Los nombres y rutas deben respetarse exactamente.
