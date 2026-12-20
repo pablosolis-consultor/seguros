@@ -91,6 +91,16 @@
     footer{padding:20px 0 30px;color:#71809a;font-size:.84rem;text-align:center}
     @media(max-width:760px){.grid{grid-template-columns:1fr}}
     @media(max-width:480px){.wrap{width:calc(100% - 28px)}.company{padding:15px;gap:9px}.company-info{gap:10px}.logo-box{width:54px;flex-basis:54px;height:50px}.go{padding:9px 11px;font-size:.8rem}}
+  
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
   </style>
 </head>
 <body>
