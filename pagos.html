@@ -50,6 +50,16 @@
     .help a{color:var(--blue);font-weight:750;text-decoration:none}
     footer{padding:20px 0 30px;color:#71809a;font-size:.84rem;text-align:center}
     @media(max-width:650px){.grid{grid-template-columns:1fr}.company{padding:17px}.go{padding:9px 12px;font-size:.85rem}}
+  
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
   </style>
 </head>
 <body>
